@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-core-feature-62"
+kind = "component"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+id = "sigmaos-core-feature-62"
+description = "SigmaOS sigmaos-core-feature-62 component"
+
+[component.metadata]
+category = "sigmaos"
+branch = "master"
+docs = "github-wiki"
